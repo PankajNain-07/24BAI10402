@@ -38,3 +38,13 @@ This repository contains trained Artificial Neural Network (ANN) models, evaluat
 * **Evaluation Visualizations:** `plots/experiment3_housing_predictions.png`
 
 ![Housing Predictions](plots/experiment3_housing_predictions.png)
+
+### Experiment 4: Multiclass Flower Classification Using ANN
+* **Objective:** Classify flowers into three distinct species (Setosa, Versicolor, Virginica) using the Iris dataset.
+* **Architecture:**
+  * **Input Layer:** Size 4 (Sepal/Petal lengths & widths).
+  * **Hidden Layers:** Dense Layer (32 units, ReLU) -> Dense Layer (16 units, ReLU).
+  * **Output Layer:** Dense Layer (3 units, Softmax activation representing class confidence probabilities).
+* **Evaluation Visualizations:** `plots/experiment4_iris_predictions.png`
+
+![Iris Predictions](plots/experiment4_iris_predictions.png)
