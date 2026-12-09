@@ -1,6 +1,28 @@
 # CSA3007: Deep Learning Laboratory Manual
 
-This repository contains trained Artificial Neural Network (ANN) models, evaluation plots, and experiment documentation for CSA3007 (Deep Learning).
+This repository contains the trained Keras/TensorFlow Artificial Neural Network (ANN) models, prediction visualizations, and architectural documentation for 5 Deep Learning experiments.
+
+---
+
+## Directory Structure
+```text
+├── README.md
+├── models/
+│   ├── experiment1_mnist.keras
+│   ├── experiment2_spam.keras
+│   ├── experiment3_housing.keras
+│   ├── experiment4_iris.keras
+│   └── experiment5_cancer_reg.keras
+└── plots/
+    ├── experiment1_mnist_predictions.png
+    ├── experiment2_spam_confusion_matrix.png
+    ├── experiment3_housing_predictions.png
+    └── experiment4_iris_predictions.png
+```
+
+---
+
+## Detailed Experiment Reports
 
 ### Experiment 1: Handwritten Digit Recognition Using ANN
 * **Objective:** Develop an ANN model to recognize handwritten digits (0–9) using the MNIST dataset.
@@ -11,7 +33,7 @@ This repository contains trained Artificial Neural Network (ANN) models, evaluat
     * Dense Layer (64 units, ReLU activation)
   * **Output Layer:** Dense Layer (10 units representing classes 0–9, Softmax activation).
 * **Loss Function:** Categorical Cross-Entropy.
-* **Evaluation Visualizations:** `plots/experiment1_mnist_predictions.png`
+* **Evaluation Visualizations:** `plots/experiment1_mnist_predictions.png` showcases a grid displaying both correct predictions (green headers) and incorrect ones (red headers) to show the qualitative boundaries of classification failures.
 
 ![MNIST Predictions](plots/experiment1_mnist_predictions.png)
 
@@ -23,7 +45,7 @@ This repository contains trained Artificial Neural Network (ANN) models, evaluat
   * **Hidden Layers:** Dense Layer (64 units, ReLU) -> Dense Layer (32 units, ReLU).
   * **Output Layer:** Dense Layer (1 unit, Sigmoid activation for binary classification).
 * **Loss Function:** Binary Cross-Entropy.
-* **Evaluation Visualizations:** `plots/experiment2_spam_confusion_matrix.png`
+* **Evaluation Visualizations:** `plots/experiment2_spam_confusion_matrix.png` plots the confusion matrix mapping exact true versus predicted spam indicators.
 
 ![Spam Confusion Matrix](plots/experiment2_spam_confusion_matrix.png)
 
@@ -35,7 +57,7 @@ This repository contains trained Artificial Neural Network (ANN) models, evaluat
   * **Hidden Layers:** Dense Layer (128 units, ReLU) -> Dense Layer (64 units, ReLU).
   * **Output Layer:** Dense Layer (1 unit, Linear activation for numerical output regression).
 * **Optimizer:** Adam Optimizer (customized learning rate = 0.01).
-* **Evaluation Visualizations:** `plots/experiment3_housing_predictions.png`
+* **Evaluation Visualizations:** `plots/experiment3_housing_predictions.png` features an actual-vs-predicted scatter plot. A red diagonal dashed line represents a perfect-fit reference pattern.
 
 ![Housing Predictions](plots/experiment3_housing_predictions.png)
 
@@ -45,7 +67,7 @@ This repository contains trained Artificial Neural Network (ANN) models, evaluat
   * **Input Layer:** Size 4 (Sepal/Petal lengths & widths).
   * **Hidden Layers:** Dense Layer (32 units, ReLU) -> Dense Layer (16 units, ReLU).
   * **Output Layer:** Dense Layer (3 units, Softmax activation representing class confidence probabilities).
-* **Evaluation Visualizations:** `plots/experiment4_iris_predictions.png`
+* **Evaluation Visualizations:** `plots/experiment4_iris_predictions.png` graphs multi-class softmax probability predictions as distinct vertical bars to visualize confidence distributions.
 
 ![Iris Predictions](plots/experiment4_iris_predictions.png)
 
