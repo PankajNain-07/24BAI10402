@@ -26,3 +26,15 @@ This repository contains trained Artificial Neural Network (ANN) models, evaluat
 * **Evaluation Visualizations:** `plots/experiment2_spam_confusion_matrix.png`
 
 ![Spam Confusion Matrix](plots/experiment2_spam_confusion_matrix.png)
+
+### Experiment 3: House Price Prediction Using ANN (Regression)
+* **Objective:** Perform regression analysis to forecast housing valuation on the California Housing dataset.
+* **Methodology:** Normalized using Standard Scaling to stabilize the backpropagation gradient updates.
+* **Architecture:**
+  * **Input Layer:** Size 8 (Dataset features).
+  * **Hidden Layers:** Dense Layer (128 units, ReLU) -> Dense Layer (64 units, ReLU).
+  * **Output Layer:** Dense Layer (1 unit, Linear activation for numerical output regression).
+* **Optimizer:** Adam Optimizer (customized learning rate = 0.01).
+* **Evaluation Visualizations:** `plots/experiment3_housing_predictions.png`
+
+![Housing Predictions](plots/experiment3_housing_predictions.png)
