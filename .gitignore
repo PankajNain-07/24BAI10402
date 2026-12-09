@@ -1,0 +1,9 @@
+# Ignore local archive packages and reference documents
+*.zip
+*.pdf
+
+# Python / OS artifacts
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
