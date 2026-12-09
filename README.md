@@ -14,3 +14,15 @@ This repository contains trained Artificial Neural Network (ANN) models, evaluat
 * **Evaluation Visualizations:** `plots/experiment1_mnist_predictions.png`
 
 ![MNIST Predictions](plots/experiment1_mnist_predictions.png)
+
+### Experiment 2: Email Spam Classification Using ANN
+* **Objective:** Classify communication entries as spam or ham using the SMS Spam Collection dataset.
+* **Methodology:** Preprocessed using a 3,000-feature TF-IDF Vectorizer with stop-word removal.
+* **Architecture:**
+  * **Input Layer:** Size 3000 TF-IDF features.
+  * **Hidden Layers:** Dense Layer (64 units, ReLU) -> Dense Layer (32 units, ReLU).
+  * **Output Layer:** Dense Layer (1 unit, Sigmoid activation for binary classification).
+* **Loss Function:** Binary Cross-Entropy.
+* **Evaluation Visualizations:** `plots/experiment2_spam_confusion_matrix.png`
+
+![Spam Confusion Matrix](plots/experiment2_spam_confusion_matrix.png)
