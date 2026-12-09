@@ -48,3 +48,11 @@ This repository contains trained Artificial Neural Network (ANN) models, evaluat
 * **Evaluation Visualizations:** `plots/experiment4_iris_predictions.png`
 
 ![Iris Predictions](plots/experiment4_iris_predictions.png)
+
+### Experiment 5: Hyperparameters and Architecture Study
+* **Objective:** Analyze how hidden layer depth, learning rate tuning, and Dropout layers combat overfitting using the Breast Cancer Wisconsin dataset.
+* **Tested Architectures:**
+  * **Shallow Model:** 1 hidden layer, no Dropout, learning rate 0.001.
+  * **Deep Overfitted Model:** 4 hidden layers, no Dropout, high learning rate (0.01).
+  * **Regularized Model:** 4 hidden layers, 30% Dropout on each intermediate layer, optimized learning rate (0.001).
+* **Summary:** Deep networks without regularization quickly exhibit diverging validation losses over epochs. Applying Dropout layers stabilizes training error, showcasing a model designed to generalize on unseen test data.
